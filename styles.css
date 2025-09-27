@@ -20,6 +20,7 @@ input[type="text"] {
     width: 160px;
     border: 1px solid #b5c1cc;
     border-radius: 5px;
+    text-align: center;
 }
 button {
     font-size: 16px;
